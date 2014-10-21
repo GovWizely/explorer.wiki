@@ -1,0 +1,1 @@
+- To install a bower package and save it to bower.json: `bower install --save PACKAGE`
