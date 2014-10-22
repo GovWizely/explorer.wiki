@@ -47,4 +47,4 @@ this.resource('trade-events', function(){});
 
 #### 8. Check that tests pass.
 
-We haven't discussed writing tests, but tests are generated and by default will at least tell you if there are any basic things wrong with your code. Run the tests by hitting http://localhost:4200/tests.
+We haven't discussed writing tests, but tests are generated and by default will at least tell you if there are any basic things wrong with your code. Run the tests by hitting [localhost:4200/tests](http://localhost:4200/tests).
