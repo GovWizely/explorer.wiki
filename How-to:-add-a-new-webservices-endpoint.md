@@ -14,7 +14,7 @@ ember g model trade-event
 ```
 Then populate the generated model class with attributes.
 
-#### 3 Create the route
+#### 3. Create the route
 ```
 ember g route trade-events/index
 ember g route trade-events
