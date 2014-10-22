@@ -32,11 +32,11 @@ ember g controller trade-events
 
 Add fields that were introduced by your model to the search-results template.
 
-#### 6. Add new endpoint to nav.
+#### 6. Add new endpoint to nav
 
 Adjust `app/templates/application.hbs` accordingly.
 
-#### 7. Adjust the router.
+#### 7. Adjust the router
 
 Open `app/router.js` and make sure that a resource is defined for your endpoint and that a function is passed to it (this makes sure that the route `your-endpoint/index` is recognized.
 ```
