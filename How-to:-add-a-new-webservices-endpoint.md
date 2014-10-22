@@ -14,10 +14,17 @@ ember g model trade-event
 ```
 Then populate the generated model class with attributes.
 
-#### 3. Create the route
+#### 3. Create routes
 ```
 ember g route trade-events/index
 ember g route trade-events
 ```
-[NEEDS DRYING UP:] Copy/paste code from existing routes into your newly created routes, and adjust to suit. Do the same for the templates that were generated.
+[NEEDS DRYING UP:] Copy/paste code from existing routes into your newly created routes and adjust to suit. Do the same for the templates that were generated.
+
+#### 4. Create controllers
+```
+ember g controller trade-events/index
+ember g controller trade-events
+```
+[NEEDS DRYING UP:] Copy/paste code from existing routes into your newly created controllers and adjust to suit.
 
