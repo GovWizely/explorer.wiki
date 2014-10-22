@@ -28,3 +28,8 @@ ember g controller trade-events
 ```
 [NEEDS DRYING UP:] Copy/paste code from existing routes into your newly created controllers and adjust to suit.
 
+#### 5. Add fields that were introduced by your model search-results template
+
+#### 6. Add new endpoint to left nav.
+
+Adjust `app/templates/application.hbs` accordingly.
