@@ -1,4 +1,4 @@
-#### 1. Choose a name for your model.
+#### 1. Choose a name for your model
 
 It should be as close to the corresponding webservices endpoint URL as possible, but also indicative of the fact that the model represents a single "thing". Examples of name choices are:
 
@@ -8,7 +8,7 @@ It should be as close to the corresponding webservices endpoint URL as possible,
   <tr><td>/trade_events/search</td><td>trade-event</td></tr>
 </table>
 
-#### 2. Create the model:
+#### 2. Create the model
 ```
 ember g model trade-event
 ```
