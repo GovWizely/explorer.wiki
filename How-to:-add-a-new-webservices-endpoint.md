@@ -1,1 +1,7 @@
-[Will add instructions here shortly.]
+1. Choose a name for your model. It should be as close to the corresponding webservices endpoint URL as possible, but also indicative of the fact that the model represents a single "thing". Examples of name choices are:
+
+<table>
+  <tr><th>webservices URL</th><th>Explorer model</th></tr>
+  <tr><td>/consolidated_screening_list/search</th><th>consolidated-screening-list-entry</th></tr>
+  <tr><td>/trade_events/search</th><th>trade-event</th></tr>
+</table>
