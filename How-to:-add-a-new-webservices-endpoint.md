@@ -1,3 +1,5 @@
+This method introduces a fair amount of duplicated code, but it does allow you to get a new endpoint up and running quickly.
+
 #### 1. Choose a name for your model
 
 It should be as close to the corresponding webservices endpoint URL as possible, but also indicative of the fact that the model represents a single "thing". Examples of name choices are:
