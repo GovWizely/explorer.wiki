@@ -16,6 +16,8 @@ ember g model trade-event
 ```
 Then populate the generated model class with attributes.
 
+If you have nested documents in your results, you've have to create models for those. See the `trade-event` model's code for an example of how to do that.
+
 #### 3. Create routes
 ```
 ember g route trade-events/index
