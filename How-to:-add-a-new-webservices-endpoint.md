@@ -39,8 +39,6 @@ ember g controller trade-events
 - Create a component that will display your search results by copying an existing file in `app/components`. Give your component the name `app/components/my-model-name-search-result.js`.
 - Create a template for your component in `app/templates/components`. Populate it based on the attributes of your model. Use other templates for guidance.
 
-Add fields that were introduced by your model to the search-results template.
-
 #### 6. Add new endpoint to nav
 
 Adjust `app/templates/application.hbs` accordingly.
