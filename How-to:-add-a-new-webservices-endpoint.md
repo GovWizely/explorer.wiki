@@ -25,6 +25,8 @@ ember g route trade-events
 ```
 [NEEDS DRYING UP:] Copy/paste code from existing routes into your newly created routes and adjust to suit. Do the same for the templates that were generated.
 
+When editing templates, you'll have to create the search form. The way in which values bind to/from the controller and select elements can be tricky to get right. Examine other controllers and templates and follow how things are done in them closely.
+
 #### 4. Create controllers
 ```
 ember g controller trade-events/index
