@@ -41,7 +41,7 @@ ember g controller trade-events
 
 #### 6. Add new endpoint to nav
 
-Adjust `app/templates/application.hbs` accordingly.
+Add an appropriate value to `navItems` in app/controllers/application.js.
 
 #### 7. Adjust the router
 
