@@ -32,7 +32,12 @@ ember g controller trade-events
 ```
 [NEEDS DRYING UP:] Copy/paste code from existing routes into your newly created controllers and adjust to suit.
 
-#### 5. Adjust search results
+#### 5. Add search results component
+
+[For further reading on Ember components, go [here](http://guides.emberjs.com/v1.10.0/components/).]
+
+- Create a component that will display your search results by copying an existing file in `app/components`. Give your component the name `app/components/my-model-name-search-result.js`.
+- Create a template for your component in `app/templates/components`. Populate it based on the attributes of your model. Use other templates for guidance.
 
 Add fields that were introduced by your model to the search-results template.
 
